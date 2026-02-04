@@ -22,7 +22,7 @@ This will prompt you to create a username and password. The credentials will be 
 node server.js
 ```
 
-4. Open a browser to http://127.0.0.1:3000/ and login with the credentials you created.
+4. Open a browser to http://127.0.0.1:3000/ and log in with the credentials you created.
 
 ## Security Best Practices
 
