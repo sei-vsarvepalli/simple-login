@@ -5,15 +5,11 @@ async function execute(username, password, users) {
 	return false;
     }
 
-    if(username == "admin" && password == "cert123") {
-	return true;
-    } else {
-	const match = await bcrypt.compare(password, hash);
-	if (!match) {
-	    return false;
-	}
-	return true;
+    const match = await bcrypt.compare(password, hash);
+    if (!match) {
+	return false;
     }
+    return true;
 }
 module.exports = {
     execute
