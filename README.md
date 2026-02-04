@@ -10,5 +10,6 @@ node server.js
 ````
 
 Open a browser to http://127.0.0.1:3000/ and test with the default username
-admin and password cert1234
+- no more default password.
+
 
